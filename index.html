@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coole Spiele</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/blockrain@0.2.0/dist/blockrain.css">
+</head>
+<body>
+    <header>
+        <h1>Willkommen bei Coole Spiele!</h1>
+    </header>
+    <main id="game-container">
+        <div id="game-selection">
+            <h2>Wähle ein Spiel:</h2>
+            <button id="play-tetris">Tetris</button>
+            <button id="play-snake">Snake</button>
+        </div>
+        <div id="tetris-container" class="game-wrapper" style="display:none;">
+            <button class="back-to-menu">Zurück zum Menü</button>
+            <div id="tetris-game" style="width: 300px; height: 600px;"></div>
+        </div>
+        <div id="snake-container" class="game-wrapper" style="display:none;">
+            <button class="back-to-menu">Zurück zum Menü</button>
+            <iframe src="snake/index.html" width="420" height="420"></iframe>
+        </div>
+    </main>
+    <footer>
+        <p>&copy; 2025 Coole Spiele</p>
+    </footer>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/blockrain@0.2.0/dist/blockrain.jquery.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
